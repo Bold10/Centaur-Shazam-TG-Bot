@@ -1,0 +1,5 @@
+aiogram>=3.4
+httpx
+pillow
+python-dotenv
+pytest
