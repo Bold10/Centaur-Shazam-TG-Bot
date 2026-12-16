@@ -1,12 +1,14 @@
 # Centaur Shazam
 
+## The Ultimate Centaur Trader Research Tool
+
 A Telegram bot that gives a reality check on any ticker, using what Centaur's tracked traders actually hold.
 
 Someone hypes a coin in your group. Reply `/cshazam` or paste `$SOL`. The bot answers with a card: how many tracked traders are long or short, whether smart money agrees with the crowd, whether the trade is crowded, and the strongest thesis behind it.
 
 ## Commands
 
-- `/cshazam <ticker>` or reply `/cshazam` to any message containing a `$TICKER`
+- `/cshazam <ticker>` or reply `/cshazam` to any message in a public or private group with the bot added into containing a `$TICKER`
 - `/chart <ticker> [15m|1h|4h|1d|1w]` price chart with a triangle wherever a tracked trader entered
 - `/auto on|off` (group admins) auto-check every `$TICKER` posted in the group
 - `/stats` most checked tickers
